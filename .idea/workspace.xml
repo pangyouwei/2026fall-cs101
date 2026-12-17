@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0ee8f520-68ac-4233-a370-cfbd8d1b99ee" name="更改" comment="2026.12.17: last mock exam just over" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;pangyouwei&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/pangyouwei/2026fall-cs101.git&quot;,
+    &quot;accountId&quot;: &quot;51e6ee48-031c-4fc7-aef4-0b44d18ff3bb&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/assignment_6/T2.py" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000131051298469" />
+      <entry key="MS500" value="1.1269241357081017" />
+      <entry key="S2" value="1.9684569867790134" />
+      <entry key="S5" value="2.84851667599857" />
+      <entry key="S10" value="4.300286310667342" />
+      <entry key="S30" value="8.081653942292988" />
+      <entry key="S60" value="10.111611188577717" />
+      <entry key="M2" value="11.427413266017457" />
+      <entry key="M5" value="12.618974131078962" />
+      <entry key="M10" value="17.391914996610762" />
+      <entry key="M15" value="27.49041770049371" />
+      <entry key="M30" value="75.31135659713149" />
+      <entry key="H1" value="179.42865416360203" />
+      <entry key="H2" value="329.958389239" />
+      <entry key="H4" value="533.00241471784" />
+      <entry key="D1" value="1955.5621148316911" />
+      <entry key="W1" value="5958.405897911097" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.2256284252006735E-303" />
+      <entry key="S5" value="8.6892254142754E-122" />
+      <entry key="S10" value="2.9477492115816884E-61" />
+      <entry key="S30" value="6.656450493949258E-21" />
+      <entry key="S60" value="8.271704425504129E-11" />
+      <entry key="M2" value="1.027204248038807E-5" />
+      <entry key="M5" value="0.015714167040458908" />
+      <entry key="M10" value="0.21276535164615892" />
+      <entry key="M15" value="0.57417559774446" />
+      <entry key="M30" value="2.299676846317143" />
+      <entry key="H1" value="6.533604979095391" />
+      <entry key="H2" value="13.626414746410914" />
+      <entry key="H4" value="25.499533165490103" />
+      <entry key="D1" value="126.96298156241217" />
+      <entry key="W1" value="419.4876605475955" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526506567949231" />
+      <entry key="MS500" value="1.1164197246255527" />
+      <entry key="S2" value="1.9644562055794694" />
+      <entry key="S5" value="2.8461731841374482" />
+      <entry key="S10" value="4.298433040573197" />
+      <entry key="S30" value="8.080436641431557" />
+      <entry key="S60" value="10.110839674219289" />
+      <entry key="M2" value="11.426984078367498" />
+      <entry key="M5" value="12.634108024159874" />
+      <entry key="M10" value="17.601155365561574" />
+      <entry key="M15" value="28.057270454930702" />
+      <entry key="M30" value="77.59567816972877" />
+      <entry key="H1" value="185.9423634333309" />
+      <entry key="H2" value="343.5658584055509" />
+      <entry key="H4" value="558.485579887493" />
+      <entry key="D1" value="2082.513798462637" />
+      <entry key="W1" value="6377.88829505838" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KPMF1w4sUUeVBMC4bb1wl46nae" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.1007.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1009.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1010.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1012.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1013.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1025_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1025_3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1108.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1110.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1110_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1117.executor&quot;: &quot;Run&quot;,
+    &quot;Python.1123.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T2_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T2_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T3_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T3_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T3_3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T3_better.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T4_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T4_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T5_brute.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.T6_dp.executor&quot;: &quot;Run&quot;,
+    &quot;Python.hi.executor&quot;: &quot;Run&quot;,
+    &quot;Python.minGroups_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.pymunk_manim_collision.executor&quot;: &quot;Run&quot;,
+    &quot;Python.t.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/2026fall-cs101&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\18900\Desktop\2026fall-cs101\assignment_7" />
+      <recent name="C:\Users\18900\Desktop\2026fall-cs101\assignment_6" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="T2" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\Desktop\2026fall-cs101\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/assignment_6" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/assignment_6/T2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="T2" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\Desktop\2026fall-cs101\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/assignment_6" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/assignment_6/T2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="T5_1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="2026fall-cs101" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/assignment_6" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\18900\Desktop\2026fall-cs101\assignment_6\T5_1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="T5_1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="2026fall-cs101" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/assignment_6" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\18900\Desktop\2026fall-cs101\assignment_6\T5_1.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.T5_1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-3c73f5f83ce7-5c0e4880bfa8-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.12573.39" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="0ee8f520-68ac-4233-a370-cfbd8d1b99ee" name="更改" comment="" />
+      <created>1791454642988</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791454642988</updated>
+    </task>
+    <task id="LOCAL-00001" summary="2026.10.9">
+      <option name="closed" value="true" />
+      <created>1791503948447</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1791503948447</updated>
+    </task>
+    <task id="LOCAL-00002" summary="2026.10.9">
+      <option name="closed" value="true" />
+      <created>1791503980256</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1791503980256</updated>
+    </task>
+    <task id="LOCAL-00003" summary="2026.10.12">
+      <option name="closed" value="true" />
+      <created>1791795535708</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1791795535708</updated>
+    </task>
+    <task id="LOCAL-00004" summary="2026.10.17">
+      <option name="closed" value="true" />
+      <created>1792244909794</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1792244909795</updated>
+    </task>
+    <task id="LOCAL-00005" summary="2026.10.17">
+      <option name="closed" value="true" />
+      <created>1792244932632</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1792244932632</updated>
+    </task>
+    <task id="LOCAL-00006" summary="2026.10.18">
+      <option name="closed" value="true" />
+      <created>1792319854871</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1792319854871</updated>
+    </task>
+    <task id="LOCAL-00007" summary="每日一题做到2026.10.13">
+      <option name="closed" value="true" />
+      <created>1792326482658</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1792326482658</updated>
+    </task>
+    <task id="LOCAL-00008" summary="ini_2026.10.20">
+      <option name="closed" value="true" />
+      <created>1792481414351</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1792481414351</updated>
+    </task>
+    <task id="LOCAL-00009" summary="2026.10.23">
+      <option name="closed" value="true" />
+      <created>1792723974617</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1792723974618</updated>
+    </task>
+    <task id="LOCAL-00010" summary="2026.10.26 ini_assignment_P">
+      <option name="closed" value="true" />
+      <created>1792978045659</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1792978045659</updated>
+    </task>
+    <task id="LOCAL-00011" summary="2026.10.26 assignment_P first-time-pymunk+manim_done">
+      <option name="closed" value="true" />
+      <created>1793005907889</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1793005907889</updated>
+    </task>
+    <task id="LOCAL-00012" summary="2026.10.30">
+      <option name="closed" value="true" />
+      <created>1793327969980</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1793327969981</updated>
+    </task>
+    <task id="LOCAL-00013" summary="2026.11.24-ini">
+      <option name="closed" value="true" />
+      <created>1795487174930</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1795487174930</updated>
+    </task>
+    <task id="LOCAL-00014" summary="2026.11.25">
+      <option name="closed" value="true" />
+      <created>1795578175462</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1795578175463</updated>
+    </task>
+    <task id="LOCAL-00015" summary="2026.11.25">
+      <option name="closed" value="true" />
+      <created>1795579577566</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1795579577566</updated>
+    </task>
+    <task id="LOCAL-00016" summary="做点#dp的每日一题">
+      <option name="closed" value="true" />
+      <created>1795617713414</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1795617713414</updated>
+    </task>
+    <task id="LOCAL-00017" summary="2026.11.26">
+      <option name="closed" value="true" />
+      <created>1795686850600</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1795686850600</updated>
+    </task>
+    <task id="LOCAL-00018" summary="2026.11.27">
+      <option name="closed" value="true" />
+      <created>1795776912708</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1795776912708</updated>
+    </task>
+    <task id="LOCAL-00019" summary="2026.12.3">
+      <option name="closed" value="true" />
+      <created>1796278786643</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796278786643</updated>
+    </task>
+    <task id="LOCAL-00020" summary="2026.12.3">
+      <option name="closed" value="true" />
+      <created>1796297933840</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1796297933841</updated>
+    </task>
+    <task id="LOCAL-00021" summary="2026.12.10考前">
+      <option name="closed" value="true" />
+      <created>1796884649780</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796884649781</updated>
+    </task>
+    <task id="LOCAL-00022" summary="2026.12.10">
+      <option name="closed" value="true" />
+      <created>1796902354717</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1796902354717</updated>
+    </task>
+    <task id="LOCAL-00023" summary="2026.12.13-ini">
+      <option name="closed" value="true" />
+      <created>1797149017120</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1797149017121</updated>
+    </task>
+    <task id="LOCAL-00024" summary="2026.12.13-ini">
+      <option name="closed" value="true" />
+      <created>1797433851147</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1797433851147</updated>
+    </task>
+    <task id="LOCAL-00025" summary="2026.12.16">
+      <option name="closed" value="true" />
+      <created>1797433893891</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1797433893891</updated>
+    </task>
+    <task id="LOCAL-00026" summary="2026.12.17: last mock exam just over">
+      <option name="closed" value="true" />
+      <created>1797499826497</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1797499826497</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="2026.10.9" />
+    <MESSAGE value="2026.10.12" />
+    <MESSAGE value="2026.10.17" />
+    <MESSAGE value="2026.10.18" />
+    <MESSAGE value="每日一题做到2026.10.13" />
+    <MESSAGE value="ini_2026.10.20" />
+    <MESSAGE value="2026.10.23" />
+    <MESSAGE value="2026.10.26 ini_assignment_P" />
+    <MESSAGE value="2026.10.26 assignment_P first-time-pymunk+manim_done" />
+    <MESSAGE value="2026.10.30" />
+    <MESSAGE value="2026.11.24-ini" />
+    <MESSAGE value="2026.11.25" />
+    <MESSAGE value="做点#dp的每日一题" />
+    <MESSAGE value="2026.11.26" />
+    <MESSAGE value="2026.11.27" />
+    <MESSAGE value="复习dfs+backtracking" />
+    <MESSAGE value="2026.12.3" />
+    <MESSAGE value="2026.12.10考前" />
+    <MESSAGE value="2026.12.10" />
+    <MESSAGE value="2026.12.13-ini" />
+    <MESSAGE value="2026.12.16" />
+    <MESSAGE value="2026.12.17: last mock exam just over" />
+    <option name="LAST_COMMIT_MESSAGE" value="2026.12.17: last mock exam just over" />
+  </component>
+</project>
