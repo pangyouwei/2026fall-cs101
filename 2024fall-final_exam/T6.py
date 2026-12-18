@@ -21,7 +21,21 @@ while q:
             if dist[r + 1][c][0] == INF:
                 dist[r + 1][c][0] = dist[r][c][0] + 1
                 q.append((r + 1, c, 0))
-
+            if dist[r][c][1] == INF:
+                dist[r][c][1] = dist[r][c][0] + 1
+                q.append((r, c, 1))
+    elif state == 1:
+        if r + 2 < n and mat[r + 2][c] != 1:
+            if dist[r + 2][c][1] == INF:
+                dist[r + 1][c][1] = dist[r][c][1] + 1
+                q.append((r + 1, c, 1))
+        if c + 1 < n and mat[r][c + 1] != 1 and mat[r + 1][c + 1] != 1:
+            if dist[r][c + 1][1] == INF:
+                dist[r][c + 1][1] = dist[r][c][1] + 1
+                q.append((r, c + 1, 1))
+            if dist[r][c][0] == INF:
+                dist[r][c][0] = dist[r][c][1] + 1
+                q.append((r, c, 0))
 
 ans = dist[n - 1][n - 2][0] if dist[n - 1][n - 2][0] != INF else -1
 print(ans)
